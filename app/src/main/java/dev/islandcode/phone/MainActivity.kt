@@ -127,7 +127,7 @@ class MainActivity : Activity() {
             PcLink.address(this).isNotEmpty() -> "Connecting to ${PcLink.address(this)} ..."
             else -> "PC not set up yet"
         }
-        val notif = enabled(Settings.Secure.ENABLED_NOTIFICATION_LISTENERS)
+        val notif = enabled("enabled_notification_listeners")
         val island = enabled(Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES)
         permStatus.text = (if (notif) "Notification access: on" else "Notification access: off") +
             "\n" + (if (island) "Island (Accessibility): on" else "Island (Accessibility): off")
