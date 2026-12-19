@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description">Shows the IslandCode island around your camera: music, messages, charging, timers and Claude on your PC. It only draws the island; it doesn\'t read your screen.</string>
+</resources>
